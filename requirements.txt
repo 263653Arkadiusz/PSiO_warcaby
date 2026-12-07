@@ -1,0 +1,8 @@
+opencv-python>=4.11.0
+numpy>=2.1.0
+pandas>=2.2.0
+scikit-learn>=1.6.0
+matplotlib>=3.10.0
+fpdf2>=2.8.0
+pygame>=2.6.1
+pydraughts>=0.6.0
