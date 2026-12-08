@@ -3,8 +3,8 @@ import threading
 import cv2
 import pygame
 
-# STREAM_URL = "http://10.181.128.72:8080/video" # ip webcam
-STREAM_URL = "http://10.112.232.145:4747/video" # droidcam
+STREAM_URL = "http://10.181.128.72:8080/video" # ip webcam
+# STREAM_URL = "http://10.112.232.145:4747/video" # droidcam
 
 latest_frame = None
 
